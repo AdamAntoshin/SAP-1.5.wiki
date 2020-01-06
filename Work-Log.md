@@ -1,6 +1,6 @@
 # Work Log
 
-This file will serve as detailed documentation for progress made to the circuit itself, in addition to any changes made to non-software aspects of the project. For software progress, see commits, pulls etc.
+This page will serve as detailed documentation for progress made to the circuit itself, in addition to any changes made to non-software aspects of the project. For software progress, see commits, pulls etc.
 
 ## 20/06/19 - 01/01/20
 
@@ -81,4 +81,4 @@ I have soldered all the necessary IC sockets and components for the A register a
 
 I have uploaded images of my boards to the documentation folder and will continute to update them every time I make significant changes/progress. I've also updated the work log with my progress on 02/01 since I forgot to do so.
 
-I'm considering starting to work on the wiki. In the end of the project, I'll have to hand in a booklet detailing my progress, so writing a wiki could help me later with writing my more detailed booklet. I'll probably set up the structure and begin writing when I have the chance.
+I also began working on the wiki, starting by moving the work log file here, after reading about how the wiki's purpose is documentation, thus rendering the file unnecessary (in its previous location).
