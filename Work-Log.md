@@ -82,3 +82,10 @@ I have soldered all the necessary IC sockets and components for the A register a
 I have uploaded images of my boards to the documentation folder and will continute to update them every time I make significant changes/progress. I've also updated the work log with my progress on 02/01 since I forgot to do so.
 
 I also began working on the wiki, starting by moving the work log file here, after reading about how the wiki's purpose is documentation, thus rendering the file unnecessary (in its previous location).
+
+## 06/01/20 (15:00)
+
+* Tested A register successfully
+* Soldered components for ALU (without 2's complement logic) and flags register (logic gates).
+* Hooked up power, ground and bypass capacitors for said parts.
+* Updated images
