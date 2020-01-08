@@ -89,3 +89,9 @@ I also began working on the wiki, starting by moving the work log file here, aft
 * Soldered components for ALU (without 2's complement logic) and flags register (logic gates).
 * Hooked up power, ground and bypass capacitors for said parts.
 * Updated images
+
+## 08/01/20
+
+* Wired ALU (minus the 2's complement logic) and flags register logic
+* Soldered part of the components for B register
+* Checked for shorts
