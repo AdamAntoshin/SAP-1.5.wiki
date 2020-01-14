@@ -102,4 +102,4 @@ I also began working on the wiki, starting by moving the work log file here, aft
 
 ## 14/01/20
 
-* Updated B register schematic
+* Updated B register and overview schematics
