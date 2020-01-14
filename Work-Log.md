@@ -95,3 +95,11 @@ I also began working on the wiki, starting by moving the work log file here, aft
 * Wired ALU (minus the 2's complement logic) and flags register logic
 * Soldered part of the components for the B register. I determined the tri-state buffer is not necessary as the register doesn't output to the bus, so the socket was not soldered. Changes will be reflected in the schematic.
 * Checked for shorts
+
+## 13/01/20
+
+* Soldered LEDs for B register and wired bypass caps, power, and part of the 2's complement logic
+
+## 14/01/20
+
+* Updated B register schematic
