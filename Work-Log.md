@@ -103,3 +103,11 @@ I also began working on the wiki, starting by moving the work log file here, aft
 ## 14/01/20
 
 * Updated B register and overview schematics
+
+## 15/01/20
+
+* Wired B register and 2's complement logic
+* Checked for shorts
+* Soldered components for display module and output register
+* Updated board images
+* Programmed a string to int lookup table in C. If I'll write an assembler for the computer, this model will serve as a key part in the code.
