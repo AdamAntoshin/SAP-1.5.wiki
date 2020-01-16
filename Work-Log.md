@@ -111,3 +111,9 @@ I also began working on the wiki, starting by moving the work log file here, aft
 * Soldered components for display module and output register
 * Updated board images
 * Programmed a string to int lookup table in C. If I'll write an assembler for the computer, this model will serve as a key part in the code.
+
+## 16/01/20
+
+* Wired display module and output register
+* Checked for shorts
+* Updated board images
