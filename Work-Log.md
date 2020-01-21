@@ -125,3 +125,9 @@ I also began working on the wiki, starting by moving the work log file here, aft
 * Wired part of the second board's external port
 * Ran tests for the whole board. Display fluctuated between the right value and all segments on. I wasn't using all of the address pins, so this made me realize I didn't connect the remaining ones to ground, causing the glitch. Display fixed successfully.
 * Updated board images
+
+## 21/01/20
+
+* Finished board 2 external port wiring
+* Updated board images
+* Updated README to include references, block diagrams and more precise description
