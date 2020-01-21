@@ -117,3 +117,10 @@ I also began working on the wiki, starting by moving the work log file here, aft
 * Wired display module and output register
 * Checked for shorts
 * Updated board images
+
+## 20/01/20
+
+* Soldered and wired bus LEDs and resistors
+* Wired part of the second board's external port
+* Ran tests for the whole board. Display fluctuated between the right value and all segments on. I wasn't using all of the address pins, so this made me realize I didn't connect the remaining ones to ground, causing the glitch. Display fixed successfully.
+* Updated board images
