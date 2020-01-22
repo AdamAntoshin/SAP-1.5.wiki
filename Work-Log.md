@@ -131,3 +131,9 @@ I also began working on the wiki, starting by moving the work log file here, aft
 * Finished board 2 external port wiring
 * Updated board images
 * Updated README to include references, block diagrams and more precise description
+
+## 22/01/20
+
+* Planned board 3 layout (Control Unit)
+* Soldered components
+* Uploaded board images
