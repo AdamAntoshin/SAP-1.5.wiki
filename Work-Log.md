@@ -137,3 +137,7 @@ I also began working on the wiki, starting by moving the work log file here, aft
 * Planned board 3 layout (Control Unit)
 * Soldered components
 * Uploaded board images
+
+## 29/01/2020
+
+* Updated Arduino EEPROM programs to be more clear and readable
