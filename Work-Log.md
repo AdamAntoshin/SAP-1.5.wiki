@@ -141,3 +141,8 @@ I also began working on the wiki, starting by moving the work log file here, aft
 ## 29/01/2020
 
 * Updated Arduino EEPROM programs to be more clear and readable
+
+## 30/01/2020
+
+* Wired part of the control unit
+* Updated board images
