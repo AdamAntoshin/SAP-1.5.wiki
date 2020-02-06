@@ -142,7 +142,20 @@ I also began working on the wiki, starting by moving the work log file here, aft
 
 * Updated Arduino EEPROM programs to be more clear and readable
 
-## 30/01/2020
+## 30/01/20
 
 * Wired part of the control unit
 * Updated board images
+
+## 05/02/20
+
+* Finished wiring control unit
+* Set up the whole system to debug (w/o the arduino)
+
+Program counter seems to behave erratically. A few hours of debugging provided little help with solving the issue, but I did come to the conclusion I should make a few changes regardless of the problem at hand:
+
+* Add electrolytic capacitors accross the power supply
+* Solder pull-up resistors for unused TTL inputs
+* Solder pull-down resistors for inverter outputs at the control unit (output is switching between ~3V and 5V without resistors)
+* Solder thick wires for the supply voltage on each board to improve power districution
+* Disconnect control unit board and walk through programs manually to narrow down the source of the problem.
