@@ -159,3 +159,9 @@ Program counter seems to behave erratically. A few hours of debugging provided l
 * Solder pull-down resistors for inverter outputs at the control unit (output is switching between ~3V and 5V without resistors)
 * Solder thick wires for the supply voltage on each board to improve power districution
 * Disconnect control unit board and walk through programs manually to narrow down the source of the problem.
+* Solder current-limiting resistors to LEDs.
+
+## 06/02/20
+
+* Soldered and wired EEPROM programmer board
+* Incorporated SPI to EEPROM programmer Arduino programs and updated pins
