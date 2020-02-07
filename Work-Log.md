@@ -165,3 +165,9 @@ Program counter seems to behave erratically. A few hours of debugging provided l
 
 * Soldered and wired EEPROM programmer board
 * Incorporated SPI to EEPROM programmer Arduino programs and updated pins
+
+## 07/02/20
+
+* Testing on an individual 74LS245 buffer chip shows adding a single 220 ohm resistor in series to the 8 LEDs at the output dramatically reduces the current (from ~320mA to ~60mA), raises the output voltage (from ~2V to ~3.6V) and keeps the brightness tolerable.
+* This week I'll be making the changes I listed on my entry two days ago and solder current limiting resistors like I connected them today (one resistor per LED group).
+* Later I'll update all the schematics to add bypass capacitors, current limiting resistors and minor fixes.
