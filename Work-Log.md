@@ -171,3 +171,17 @@ Program counter seems to behave erratically. A few hours of debugging provided l
 * Testing on an individual 74LS245 buffer chip shows adding a single 220 ohm resistor in series to the 8 LEDs at the output dramatically reduces the current (from ~320mA to ~60mA), raises the output voltage (from ~2V to ~3.6V) and keeps the brightness tolerable.
 * This week I'll be making the changes I listed on my entry two days ago and solder current limiting resistors like I connected them today (one resistor per LED group).
 * Later I'll update all the schematics to add bypass capacitors, current limiting resistors and minor fixes.
+
+## 13/02/20
+
+* Soldered current limiting resistors to LEDs
+* Soldered pull-up resistors to unused TTL inputs
+* Soldered pull-down resistors to CU inverter outputs
+* Added 220uF electrolytic capacitors accross PSU
+
+## 22/02/20
+
+* Temporarily solved erratic program counter behaviour by shorting HLT line to ground. Apparently, it's common for EEPROM outputs to "jump" whenever the address changes.
+* Temporarily solved random A register clearing by adding 100 ohm pull-down resistors to CLR pins.
+* Found out flags register isn't working
+* Made computer run a simple program: add 1 to a number and display it. Program runs in an infinite loop.
