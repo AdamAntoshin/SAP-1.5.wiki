@@ -181,7 +181,13 @@ Program counter seems to behave erratically. A few hours of debugging provided l
 
 ## 22/02/20
 
-* Temporarily solved erratic program counter behaviour by shorting HLT line to ground. Apparently, it's common for EEPROM outputs to "jump" whenever the address changes.
+* Temporarily solved erratic program counter behaviour by shorting HLT line to ground. Apparently, it's common for EEPROM outputs to fluctuate whenever the address changes.
 * Temporarily solved random A register clearing by adding 100 ohm pull-down resistors to CLR pins.
 * Found out flags register isn't working
 * Made computer run a simple program: add 1 to a number and display it. Program runs in an infinite loop.
+
+## 28/02/20
+
+* Temporarily solved the HLT fluctiation problem with an LP pass. Now the HALT instruction works in low clock frequencies. Will permanently solve the problem with a register to make a clock-latching HLT line.
+* Found the source to the flags register problem to be a loose jumper wire. Register working properly now.
+* Made the computer run a fibonacci sequence program that halts when output overflows. 
