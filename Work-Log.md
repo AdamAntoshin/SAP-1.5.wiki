@@ -191,3 +191,13 @@ Program counter seems to behave erratically. A few hours of debugging provided l
 * Temporarily solved the HLT fluctiation problem with an LP pass. Now the HALT instruction works in low clock frequencies. Will permanently solve the problem with a register to make a clock-latching HLT line.
 * Found the source to the flags register problem to be a loose jumper wire. Register working properly now.
 * Made the computer run a fibonacci sequence program that halts when output overflows. 
+
+## 13/02/20
+
+* Soldered pulldown resistors on register A
+* Successfully tested HLT latch solution with an 8-bit register chip
+* Started planning "wire box" to which the boards will connect with flat wires
+
+## 16/03/20
+
+* Major schematic revision
