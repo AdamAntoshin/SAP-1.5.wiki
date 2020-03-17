@@ -201,3 +201,8 @@ Program counter seems to behave erratically. A few hours of debugging provided l
 ## 16/03/20
 
 * Major schematic revision
+
+## 17/03/20
+
+* Added output interrupt to Arduino driver (schematic)
+* Created board ports schematic
