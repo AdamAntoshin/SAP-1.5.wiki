@@ -206,3 +206,11 @@ Program counter seems to behave erratically. A few hours of debugging provided l
 
 * Added output interrupt to Arduino driver (schematic)
 * Created board ports schematic
+
+## Aftermath
+
+Due to the limitation imposed by the COVID-19 pandemic, I was unable to complete the entire project. I was, however, able to build the entire circuit of the CPU itself (without the Arduino driver). I've also completed the project booklet, which I was able to turn in without an actual working product. Overall, regardless of the fact I was unable to complete the circuit, I think the project was a success.
+
+To prevent this repo from turning useless, I'll work on updating the wiki to help other pursue similar projects. The wiki will be a short and simple translation of my booklet (which I might also upload).
+
+If I decide to work on this project further, I'll make sure to update the repo accordingly.  
